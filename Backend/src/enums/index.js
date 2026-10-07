@@ -6,4 +6,4 @@ const TASK_STATUS = Object.freeze({
   COMPLETED: 'COMPLETED',
 });
 
-module.exports = { TASK_STATUS };
+module.exports = { TASK_STATUS };   

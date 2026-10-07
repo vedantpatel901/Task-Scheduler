@@ -19,7 +19,7 @@ module.exports = (sequelize, DataTypes) => {
     description: DataTypes.TEXT,
     scheduledAt: { type: DataTypes.DATE, allowNull: false },
     status: { type: DataTypes.STRING, allowNull: false , defaultValue: TASK_STATUS.PENDING},
-    attempts: { type: DataTypes.INTEGER, allowNull: false},
+    attempts: { type: DataTypes.INTEGER, allowNull: false , defaultValue: 0},
     lastError: DataTypes.TEXT,
     executedAt: DataTypes.DATE,
     completedAt: DataTypes.DATE
