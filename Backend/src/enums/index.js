@@ -1,0 +1,9 @@
+const TASK_STATUS = Object.freeze({
+  PENDING: 'PENDING',
+  PROCESSING: 'PROCESSING',
+  EXECUTED: 'EXECUTED',
+  FAILED: 'FAILED',
+  COMPLETED: 'COMPLETED',
+});
+
+module.exports = { TASK_STATUS };
