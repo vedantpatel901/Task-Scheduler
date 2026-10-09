@@ -1,5 +1,5 @@
 const {StatusCodes} = require('http-status-codes');
-const taskService = require('../services/taskService.JS');
+const taskService = require('../services/taskService');
 
 const createTask = async (req, res, next) => {
    const task = await taskService.createTask(req.validated.body);

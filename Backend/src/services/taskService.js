@@ -2,6 +2,7 @@ const { StatusCodes } = require('http-status-codes');
 const taskRepository = require('../repositories/taskRepository');
 const AppError = require('../utils/AppError');
 const { TASK_STATUS } = require('../enums');
+const { scheduleTask } = require('../queue/taskQueue');
 
 class TaskService {
   async createTask({ title, description, scheduledAt }) {
@@ -12,7 +13,7 @@ class TaskService {
       status: TASK_STATUS.PENDING,
       attempts: 0,
     });
-
+   await scheduleTask(task);
     return task;
   }
 
