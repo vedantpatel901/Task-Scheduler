@@ -1,6 +1,6 @@
 const app = require('./app.js');
 const { PORT } = require('./config/server.config.js');
-const { sequelize } = require('./config/db.js');
+const  sequelize  = require('./config/db.js');
 
 const start = async () => {
   try {

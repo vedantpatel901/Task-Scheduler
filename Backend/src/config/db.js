@@ -8,4 +8,4 @@ const sequelize = new Sequelize(DB.name, DB.user, DB.password, {
   logging: false,
 });
 
-module.exports = { sequelize };
+module.exports =  sequelize ;
