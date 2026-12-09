@@ -2,7 +2,7 @@
 
 A full-stack web app where users create tasks scheduled for a future time. A background worker runs each task automatically when its time arrives, and the UI shows the live status.
 
-**Quick links:** [Setup](#setup) | [API](#api) | [System design](#system-design) | [Improvements](#improvements-with-more-time) | [AI usage](./AI_USAGE.md)
+**Quick links:** [Setup](#setup) | [API](#api) | [System design](#system-design)
 
 ---
 

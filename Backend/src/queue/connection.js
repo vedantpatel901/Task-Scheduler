@@ -1,4 +1,4 @@
 const IORedis = require('ioredis');
-const {REDIS} = require('../config/server.config.js');
+const { REDIS_URL } = require('../config/server.config.js');
 
-module.exports = new IORedis(REDIS, { maxRetriesPerRequest: null });
+module.exports = new IORedis(REDIS_URL, { maxRetriesPerRequest: null });

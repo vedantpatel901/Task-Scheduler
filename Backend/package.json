@@ -6,7 +6,8 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "nodemon src/index.js",
-    "worker": "nodemon src/workers/taskWorker.js"
+    "worker": "nodemon src/workers/taskWorker.js",
+    "start": "node src/index.js"
   },
   "keywords": [],
   "author": "",
