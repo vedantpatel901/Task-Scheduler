@@ -1,4 +1,4 @@
-const BASE_URL = import.meta.env.VITE_API_URL;
+const BASE_URL = import.meta.env.VITE_API_URL || 'https://task-scheduler-gl0w.onrender.com/api';
 
 async function request(path, options) {
   const response = await fetch(BASE_URL + path, {
