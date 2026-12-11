@@ -6,19 +6,16 @@ A full-stack web app where users create tasks scheduled for a future time. A bac
 
 ---
 
-## Stack choice
+## Tech stack
 
-The assignment lists Django, Celery and DRF. I built the backend with **Node.js and Express** instead, and kept the same architecture.
-
-| Assignment asked for | What I used | Role |
-|---|---|---|
-| Django + DRF | Node.js + Express 5 | REST API |
-| Celery + Redis | BullMQ + Redis | Delayed jobs, retries, background worker |
-| Django ORM | Sequelize 6 + migrations | Database access |
-| DRF serializers | Zod | Input validation |
-| API docs | swagger-ui-express | Docs at `/api/docs/` |
-| PostgreSQL | PostgreSQL 16 (Docker) | Database |
-| React 18.3.1+ | React with Vite (JavaScript) | Frontend |
+| Technology | Role |
+|---|---|
+| JavaScript, Node.js, Express 5 | Backend REST API |
+| React 19, Vite | Frontend |
+| PostgreSQL 16, Sequelize 6 | Database and ORM |
+| Redis 7, BullMQ | Delayed jobs, retries, and background worker |
+| Zod | Input validation |
+| Swagger UI Express | API documentation |
 
 ---
 
