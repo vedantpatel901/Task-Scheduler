@@ -2,7 +2,18 @@
 
 A full-stack web app where users create tasks scheduled for a future time. A background worker runs each task automatically when its time arrives, and the UI shows the live status.
 
-**Quick links:** [Setup](#setup) | [API](#api) | [System design](#system-design)
+**Quick links:** [Live app](#live-deployment) | [Setup](#setup) | [API](#api) | [System design](#system-design)
+
+---
+
+## Live deployment
+
+| Part | URL |
+|---|---|
+| Frontend | https://task-scheduler-three-silk.vercel.app/ |
+| Backend API | https://task-scheduler-swt6.onrender.com/api |
+| Interactive API docs | https://task-scheduler-swt6.onrender.com/api/docs/ |
+| Health check | https://task-scheduler-swt6.onrender.com/api/health |
 
 ---
 
@@ -124,9 +135,11 @@ flowchart LR
 
 ## API
 
-Base URL: `http://localhost:3000/api`
+**Deployed:** `https://task-scheduler-swt6.onrender.com/api`
 
-Interactive docs: `http://localhost:3000/api/docs/`
+**Local:** `http://localhost:3000/api`
+
+**Interactive docs:** [https://task-scheduler-swt6.onrender.com/api/docs/](https://task-scheduler-swt6.onrender.com/api/docs/)
 
 | Method | Path | Purpose | Success | Errors |
 |---|---|---|---|---|
